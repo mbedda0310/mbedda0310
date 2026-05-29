@@ -1,88 +1,110 @@
-# Hi everyone :wave:
+# Hi there 👋
 
-I'm a software engineer from Czechia, hacking things together @ [Ona](https://ona.com).
+I'm  AI Researcher, and Data Scientist with expertise in Artificial Intelligence, Machine Learning, Data Analytics, and Intelligent Systems.
 
+My work focuses on developing AI-driven solutions, advanced analytics, and data visualization platforms that transform complex data into actionable insights. I have extensive experience in speech processing, image analysis, machine learning, and dashboard development.
 
-<details>
-<summary>
-  More stuff about me
-</summary>
+## 🚀 About Me
 
-## Quick overview
+* 🎓  supervisor of several PHD  in Artificial Intelligence
+* 🤖 Specialized in AI applications for Speech Processing and Computer Vision
+* 📊 Passionate about Data Science, Data Analytics, and Business Intelligence
+* 🧠 Interested in Agentic AI and Large Language Models (LLMs)
+* 📈 Experienced in transforming data into interactive dashboards and decision-support systems
+* 💻 strong background in scientific computing and AI development
 
+## 🔬 Research Interests
 
-#### GitHub stats 
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api?username=filiptronicek&show_icons=true&line_height=27&include_all_commits=true" alt="My github stats" />
-</a>  
+* Artificial Intelligence
+* Machine Learning & Deep Learning
+* Speech Recognition and Processing
+* Computer Vision and Image Analysis
+* Agentic AI Systems
+* Large Language Models (LLMs)
+* Predictive Analytics
+* Healthcare Analytics
+* Intelligent Decision Support Systems
+* Data Mining and Knowledge Discovery
 
+## 💻 Technical Skills
 
- (also from a project I have contributed to, [anuraghazra/github-readme-stats](https://github.com/anuraghazra/github-readme-stats))
-- I write a [blog](https://blog.trnck.dev/)
+### Programming Languages
 
-Biggest supporters of my OSS work ($25 or more in [my tiers](https://github.com/sponsors/filiptronicek/)):
-- [Kyle Daigle](https://github.com/kdaigle)
+* C++
+* Python
 
+  * Deep Learning
+  * Machine Learning
+  * Data Science
+  * AI Model Development
+* MATLAB
 
-### What I do
+### AI & Data Science
 
-I do Open Source. In fact, I do Open Source so much, that 95% of my work on
-GitHub is free and open to everyone. I am really passionate about doing web
-development, it is in my opinion the best combination of logical programming and
-(sometimes) beautiful design.
+* Machine Learning
+* Deep Learning
+* Computer Vision
+* Speech Processing
+* Natural Language Processing (NLP)
+* Agentic AI
+* Large Language Models (LLMs)
+* Predictive Modeling
+* Statistical Analysis
 
-## My skills 📜
+### Data Analytics & Visualization
 
-### Web technologies
+* Power BI
+* Tableau
+* Data Visualization
+* Dashboard Development
+* Business Intelligence
+* KPI Design and Monitoring
 
-- JavaScript
-  ([LinkedIn Assesments Certified](https://www.linkedin.com/in/filiptronicek/))
-- TypeScript
-- Next.js
-- Prisma
-- HTML, CSS
-  ([Microsoft Certified](https://www.youracclaim.com/badges/6d5a4a58-c895-4d7e-a725-db1441e9d979/public_url))
-- SCSS
-- Node.js ([LinkedIn Assesments Certified](https://www.linkedin.com/in/filiptronicek/))
-- Deno
-- WordPress
-  ([LinkedIn Assesments Certified](https://www.linkedin.com/in/filiptronicek/))
-- PHP
-- MySQL
-- Microsoft Azure ([AZ 900 Certification](https://www.credly.com/badges/1da5ef87-dc8f-4aeb-8870-c19d0e020895/public_url))
+### Tools & Technologies
 
-### Application Development
+* Git & GitHub
+* Jupyter Notebook
+* TensorFlow
+* PyTorch
+* OpenCV
+* Scikit-learn
+* CUDA
+* NVIDIA GPU Computing
 
-- Python ([Microsoft Certified](https://www.youracclaim.com/badges/46b260a8-ef2c-41a3-9f61-aa0920eab84a/public_url))
-- C++ (sort of)
+## 📊 Areas of Expertise
 
-### Productivity utilities
+* AI Solution Development
+* Data Analysis and Visualization
+* Dashboard Design and Development
+* Speech and Image Processing Systems
+* Research and Academic Supervision
+* Intelligent Automation
+* Decision Support Systems
+* AI Infrastructure and GPU-Based Computing
 
-- Microsoft Office - I am a Certified
-  [Excel](https://www.youracclaim.com/badges/36154164-82b5-4fbf-b65c-c152af720245/public_url)
-  and
-  [Word](https://www.youracclaim.com/badges/6f4eee1d-3379-4a8b-b846-35762708d4b8/public_url)
-  Expert
+## 🌱 Currently Exploring
 
-### Languages 🌐
+* Agentic AI Architectures
+* Multi-Agent Systems
+* Retrieval-Augmented Generation (RAG)
+* Large Language Model Fine-Tuning
+* AI for Healthcare and National-Scale Data Platforms
+* GPU-Accelerated AI Infrastructure
 
-| Language      | Proficiency                                                               |
-| ------------- | ------------------------------------------------------------------------- |
-| English (duh) | C2 ([EFSET certified](https://www.efset.org/cert/5P5Pp1))                 |
-| German        | B1 ([DSD Certificate](https://www.goethe.de/en/spr/kup/prf/prf/gb1.html)) |
-| Czech         | Native language                                                           |
+## 🤝 Collaboration Interests
 
-## What I'm currently learning 📚
+I am interested in collaborating on:
 
-- Diving into VS Code's code base
-- Typescript's magic
-- Rust's blazing-fastness
+* AI Research Projects
+* Data Science Initiatives
+* Computer Vision Applications
+* Speech Processing Systems
+* Agentic AI Platforms
+* Healthcare Analytics Solutions
+* Open Source AI Projects
 
-## My own dictionary 📕:
+## 📫 Connect With Me
 
-| Word / abreviation | Meaning                                                | Note                                             |
-| ------------------ | ------------------------------------------------------ | ------------------------------------------------ |
-| FFO                | Fífa Friendly Office (a place where I can work safely) | Idea by [@aellopos](https://github.com/aellopos) |
+Feel free to connect and collaborate on AI, Data Science, Analytics, and Intelligent Systems projects.
 
-</details>
-
+*"Transforming data into intelligence and intelligence into impact."*
